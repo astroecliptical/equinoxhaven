@@ -1,0 +1,47 @@
+{
+  "$comment_update_at": "https://sms.oxydien.dev/?ref=heads",
+  "$schema": "https://raw.githubusercontent.com/oxydien/simple-mod-sync/refs/heads/main/schema.json",
+  "environment": {
+    "mc_loader": "fabric",
+    "mc_version": "1.21.1"
+  },
+  "sync_version": 3,
+  "sync": [
+    {
+      "$platform_data": "",
+      "name": "wectools",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/FXHkJAKx/versions/lTlP6A6i/WorldEditColoredTools-1.1.0.jar",
+      "version": "lTlP6A6i"
+    },
+    {
+      "$platform_data": "",
+      "name": "cloth-config",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
+      "version": "cJ3qekXn"
+    },
+    {
+      "$platform_data": "",
+      "name": "simple-voice-chat",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+      "version": "VS5X7jZd"
+    },
+    {
+      "$platform_data": "",
+      "name": "sodium",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+      "version": "P6SEPTir"
+    },
+    {
+      "$platform_data": "",
+      "name": "fabric-api",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "version": "xAFIszFy"
+    }
+  ],
+  "modify": []
+}
